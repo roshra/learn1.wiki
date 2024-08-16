@@ -3,18 +3,17 @@
 # Install kubernetes on raspberry pi 4 
 
 ## Add String to `/boot/firmware/cmdline.txt` on All Nodes
-<pre><code>
-sudo ssh rosh@192.168.0.191 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"
+<pre><code>sudo ssh rosh@192.168.0.191 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"</code></pre>
 
-sudo ssh rosh@192.168.0.192 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt" ; "cat /boot/firmware/cmdline.txt"
+<pre><code>sudo ssh rosh@192.168.0.192 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt" ; "cat /boot/firmware/cmdline.txt"</code></pre>
 
-sudo ssh rosh@192.168.0.193 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"
+<pre><code>ssh rosh@192.168.0.193 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"</code></pre>sudo 
 
-  sudo ssh rosh@192.168.0.194 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"
+<pre><code>sudo ssh rosh@192.168.0.194 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"</code></pre>
 
-sudo ssh rosh@192.168.0.195 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"
+<pre><code>sudo ssh rosh@192.168.0.195 "sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"</code></pre>
 
-</code></pre>
+
 
 ## 
 
