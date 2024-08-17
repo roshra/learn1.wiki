@@ -41,10 +41,10 @@ node6     : 192.168.0.195
 <pre><code>sudo ssh rosh@192.168.0.195 "sudo swapoff -a \
 ; sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo cp /boot/firmware/cmdline.txt /boot/cmdline.txt; sudo reboot now"</code></pre>
 
-## On node1, Install k3s
+## From node1, Install k3s
 <pre><code>sudo curl -sfL https://get.k3s.io | sh -</code></pre>
 
-## From node1 fetch TOKEN
+## From node1, fetch TOKEN
 <pre><code>TOKEN=$(sudo cat /var/lib/rancher/k3s/server/node-token)</code></pre>
 
 
