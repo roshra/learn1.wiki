@@ -46,8 +46,7 @@ node6     : 192.168.0.195
 
 ## From node1, fetch TOKEN
 <pre><code>TOKEN=$(sudo cat /var/lib/rancher/k3s/server/node-token)</code></pre>
-K1034624c29fbe926567ac254b53bce3c9e7fa6ecf2f94bb2eb51a325a81ed194a3::server:bfe4019032d3308223858c21b32c1199
-
+`K1034624c29fbe926567ac254b53bce3c9e7fa6ecf2f94bb2eb51a325a81ed194a3::server:bfe4019032d3308223858c21b32c1199`
 
 ## Add Worker Nodes
 Here we have Run this command on node2,node3,node4,node5
