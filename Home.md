@@ -9,15 +9,15 @@
 <pre><code>sudo ssh rosh@192.168.0.190 "sudo swapoff -a
 ; sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo reboot now"</code></pre>
 <pre><code>sudo swapoff -a
-; sudo ssh rosh@192.168.0.191 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo reboot now"</code></pre>
+; sudo ssh rosh@192.168.0.191 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo reboot now"</code></pre>
 <pre><code>sudo swapoff -a
-; sudo ssh rosh@192.168.0.192 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo reboot now"</code></pre>
+; sudo ssh rosh@192.168.0.192 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo reboot now"</code></pre>
 <pre><code>sudo swapoff -a
-; sudo ssh rosh@192.168.0.193 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo reboot now"</code></pre>
+; sudo ssh rosh@192.168.0.193 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo reboot now"</code></pre>
 <pre><code>sudo swapoff -a
-; sudo ssh rosh@192.168.0.194 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo reboot now"</code></pre>
+; sudo ssh rosh@192.168.0.194 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo reboot now"</code></pre>
 <pre><code>sudo swapoff -a
-; sudo ssh rosh@192.168.0.195 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"</code></pre>
+; sudo ssh rosh@192.168.0.195 "sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt"</code></pre>
 
 ## From Master Node Example 192.168.0.190 - Assign TOKEN to Variable
 <pre><code>TOKEN=$(sudo cat /var/lib/rancher/k3s/server/node-token)</code></pre>
