@@ -1,9 +1,8 @@
 # Deploy the Kubernetes Dashboard
+<pre><code>kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml</code></pre>
 
-## Deploy the Kubernetes Dashboard
-`kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml`
-
-## Create a Service Account and ClusterRoleBinding file "dashboard-adminuser.yaml"
+# Create a Service Account and ClusterRoleBinding file "dashboard-adminuser.yaml"
+<pre><code>
 apiVersion: v1
 kind: ServiceAccount
 metadata:
@@ -22,16 +21,19 @@ subjects:
   - kind: ServiceAccount
     name: admin-user
     namespace: kubernetes-dashboard
+</code></pre>
+
+# Apply Configuration
+<pre><code>kubectl apply -f dashboard-adminuser.yaml</code></pre>
+
+# Obtain Access Token
+<pre><code>kubectl -n kubernetes-dashboard create token admin-user</code></pre>
 
 
-## Apply Configuration
-`kubectl apply -f dashboard-adminuser.yaml` 
+# Access the Dashboard via Proxy
+<pre><code>kubectl proxy</code></pre>
 
-## Obtain Access Token
-`kubectl -n kubernetes-dashboard create token admin-user`
 
-## Access the Dashboard via Proxy
-`kubectl proxy`
+# Dashboard URL 
+<pre><code>[kubectl proxy](http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/)</code></pre>
 
-## Dashboard URL 
-`http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/`
