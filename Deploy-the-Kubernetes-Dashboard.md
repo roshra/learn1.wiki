@@ -4,7 +4,7 @@
 `kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml`
 
 ## Create a Service Account and ClusterRoleBinding file "dashboard-adminuser.yaml"
-`apiVersion: v1
+apiVersion: v1
 kind: ServiceAccount
 metadata:
   name: admin-user
@@ -22,7 +22,7 @@ subjects:
   - kind: ServiceAccount
     name: admin-user
     namespace: kubernetes-dashboard
-`
+
 
 ## Apply Configuration
 `kubectl apply -f dashboard-adminuser.yaml` 
