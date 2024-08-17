@@ -1,5 +1,27 @@
 ![OM](https://github.com/user-attachments/assets/519923cd-e1b7-47fa-a797-f527db7171d5)
 
+# Prerequisite
+* Raspberry Pi 4 - Six raspberry pi's running on Raspberry OS 
+`rosh@node1:~ $ cat /etc/os-release 
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+` 
+* All the Nodes Stacked with in OS and Network Ready State
+`Host Name : IP Address`
+`node1     : 192.168.0.190`
+`node2     : 192.168.0.191`
+`node3     : 192.168.0.192`
+`node4     : 192.168.0.193`
+`node5     : 192.168.0.194`
+`node6     : 192.168.0.195`
+
 # Install kubernetes on raspberry pi 4 
 
 ## From chosen Node Example 192.168.0.190 - Install k3s
