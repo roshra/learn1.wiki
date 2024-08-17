@@ -3,9 +3,7 @@
 ## Deploy the Kubernetes Dashboard
 `kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml`
 
-## Create a Service Account and ClusterRoleBinding
-
-`dashboard-adminuser.yaml`
+## Create a Service Account and ClusterRoleBinding file "dashboard-adminuser.yaml"
 `apiVersion: v1
 kind: ServiceAccount
 metadata:
