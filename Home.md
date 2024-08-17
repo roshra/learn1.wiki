@@ -53,7 +53,7 @@ Here we have Run this command on node2,node3,node4,node5
 <pre><code>curl -sfL https://get.k3s.io | K3S_URL=https://192.168.0.190:6443 \
   K3S_TOKEN="K1034624c29fbe926567ac254b53bce3c9e7fa6ecf2f94bb2eb51a325a81ed194a3::server:bfe4019032d3308223858c21b32c1199" sh -</code></pre>
 
-## From Master Node Issue a kubectl get nodes command
+## Fetch Node details
 <pre><code>
 NAME    STATUS   ROLES                       AGE     VERSION        INTERNAL-IP     EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION      CONTAINER-RUNTIME
 node1   Ready    control-plane,etcd,master   4h13m   v1.30.3+k3s1   192.168.0.190   <none>        Debian GNU/Linux 12 (bookworm)   6.6.31+rpt-rpi-v8   containerd://1.7.17-k3s1
