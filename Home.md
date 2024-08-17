@@ -7,7 +7,7 @@
 
 ## From Master Node Example 192.168.0.190 - Add String cgroup_memory=1 cgroup_enable=memory to /boot/firmware/cmdline.txt on All Nodes
 <pre><code>sudo ssh rosh@192.168.0.190 "sudo swapoff -a
-; sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo cp /boot/firmware/cmdline.txt /boot/cmdline.txt; sudo reboot now"</code></pre>
+; sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo cp /boot/firmware/cmdline.txt /boot/cmdline.txt; sudo reboot now"</code></pre>
 <pre><code>sudo ssh rosh@192.168.0.191 "sudo swapoff -a
 ; sudo sed -i 's/^CONF_SWAPSIZE=.*/CONF_SWAPSIZE=0/' /etc/dphys-swapfile ; sudo sed -i  's/$/ cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory/' /boot/firmware/cmdline.txt ; cat /boot/firmware/cmdline.txt ; sudo cp /boot/firmware/cmdline.txt /boot/cmdline.txt; sudo reboot now"</code></pre>
 <pre><code>sudo ssh rosh@192.168.0.192 "sudo swapoff -a
