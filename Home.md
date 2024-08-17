@@ -2,7 +2,7 @@
 
 # Create Kubernetes Cluster
 
-# Prerequisite
+## Prerequisite
 * Raspberry Pi 4 - Six raspberry pi's running on Raspberry OS 
 <pre><code>
 rosh@node1:~ $ cat /etc/os-release 
