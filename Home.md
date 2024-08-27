@@ -68,7 +68,19 @@ node6   Ready    <none>                      43m     v1.30.3+k3s1   192.168.0.19
 
 </code></pre>
 
-## Raspberry pi is not connecting to wireless post poweron, issue below command
+## Raspberry pi is not connecting to wireless post power on, issue below command to  resolve
+<pre><code>
+rosh@node1:~ $ sudo  kubectl get nodes -o wide
+NAME    STATUS     ROLES                       AGE   VERSION        INTERNAL-IP     EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION      CONTAINER-RUNTIME
+node1   Ready      control-plane,etcd,master   10d   v1.30.3+k3s1   192.168.0.190   <none>        Debian GNU/Linux 12 (bookworm)   6.6.31+rpt-rpi-v8   containerd://1.7.17-k3s1
+node2   Ready      <none>                      10d   v1.30.3+k3s1   192.168.0.191   <none>        Debian GNU/Linux 12 (bookworm)   6.6.31+rpt-rpi-v8   containerd://1.7.17-k3s1
+node3   Ready      <none>                      10d   v1.30.3+k3s1   192.168.0.192   <none>        Debian GNU/Linux 12 (bookworm)   6.6.31+rpt-rpi-v8   containerd://1.7.17-k3s1
+node4   NotReady   <none>                      10d   v1.30.3+k3s1   192.168.0.193   <none>        Debian GNU/Linux 12 (bookworm)   6.6.31+rpt-rpi-v8   containerd://1.7.17-k3s1
+node5   NotReady   <none>                      10d   v1.30.3+k3s1   192.168.0.194   <none>        Debian GNU/Linux 12 (bookworm)   6.6.31+rpt-rpi-v8   containerd://1.7.17-k3s1
+node6   Ready      <none>                      10d   v1.30.3+k3s1   192.168.0.195   <none>        Debian GNU/Linux 12 (bookworm)   6.6.31+rpt-rpi-v8   containerd://1.7.17-k3s1
+
+</code></pre>
+
 <pre><code>
 sudo rm -rf /var/run/wpa_supplicant/wlan0 
 sudo wpa_supplicant -c/etc/wpa_supplicant/wpa_supplicant.conf -iwlan0
