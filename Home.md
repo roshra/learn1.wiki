@@ -68,5 +68,15 @@ node6   Ready    <none>                      43m     v1.30.3+k3s1   192.168.0.19
 
 </code></pre>
 
+## Raspberry pi is not connecting to wireless post poweron, issue below command
+<pre><code>
+sudo rm -rf /var/run/wpa_supplicant/wlan0 
+sudo wpa_supplicant -c/etc/wpa_supplicant/wpa_supplicant.conf -iwlan0
+sudo reboot  now
+</code></pre>
+
+
+
+
 ## Reference
 https://everythingdevops.dev/step-by-step-guide-creating-a-kubernetes-cluster-on-raspberry-pi-5-with-k3s/
